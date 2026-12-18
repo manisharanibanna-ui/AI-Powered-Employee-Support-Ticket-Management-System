@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Agent Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script src="{{ url_for('static', filename='js/agent_dashboard.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Employee Support</a>
+    <nav aria-label="Main navigation">
+      <a href="/">Submit a ticket</a>
+      <a aria-current="page" href="/agents">Agent dashboard</a>
+    </nav>
+  </header>
+  <main class="page-shell dashboard-shell">
+    <section class="intro dashboard-intro">
+      <div>
+        <p class="eyebrow">SUPPORT WORKSPACE</p>
+        <h1>Ticket queue</h1>
+        <p>Review submitted requests, inspect AI suggestions, and update ticket status.</p>
+      </div>
+      <button id="refresh-tickets" class="button button-secondary" type="button">Refresh queue</button>
+    </section>
+    <section class="panel queue-panel" aria-labelledby="queue-title">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">CURRENT REQUESTS</p>
+          <h2 id="queue-title">All tickets <span id="ticket-count" class="count-badge">0</span></h2>
+        </div>
+        <p id="queue-message" class="queue-message" role="status" aria-live="polite"></p>
+      </div>
+      <div id="ticket-list" class="ticket-list" aria-live="polite">
+        <p class="empty-state">Loading tickets…</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Prototype dashboard; access controls are not configured.</footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee IT Support</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script src="{{ url_for('static', filename='js/assistant.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/employee.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Employee Support</a>
+    <nav aria-label="Main navigation">
+      <a aria-current="page" href="/">Submit a ticket</a>
+      <a href="/agents">Agent dashboard</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <section class="intro">
+      <p class="eyebrow">IT SUPPORT</p>
+      <h1>How can we help?</h1>
+      <p>Describe the issue and the support team will review your request.</p>
+    </section>
+    <section class="panel assistant-panel" aria-labelledby="assistant-title">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">EMPLOYEE SUPPORT ASSISTANT</p>
+          <h2 id="assistant-title">Describe your issue</h2>
+        </div>
+        <span id="assistant-mode-badge" class="ai-mode-badge">Checking LLM configuration…</span>
+      </div>
+      <p class="assistant-notice">
+        This assistant uses the local category model and existing knowledge base. Use synthetic
+        examples only; do not enter names, account details, passwords, codes, or confidential information.
+      </p>
+      <div id="assistant-messages" class="assistant-messages" role="log"
+           aria-live="polite" aria-relevant="additions">
+        <p class="empty-state">Starting the support conversation…</p>
+      </div>
+      <section id="assistant-articles" class="assistant-articles" aria-label="Knowledge-base sources" hidden></section>
+      <form id="assistant-message-form" class="assistant-message-form">
+        <label for="assistant-message">Your message</label>
+        <textarea id="assistant-message" name="message" rows="3" maxlength="2000"
+                  placeholder="For example: My external display stays blank when connected to my laptop."
+                  required></textarea>
+        <button id="assistant-send" class="button button-primary" type="submit">Send message</button>
+      </form>
+      <form id="assistant-draft-form" class="assistant-draft-form" hidden>
+        <input id="assistant-draft-conversation" name="conversation" type="hidden">
+        <div class="draft-heading">
+          <p class="eyebrow">TICKET DRAFT · REVIEW REQUIRED</p>
+          <h3>Review and edit before submitting</h3>
+          <p>No ticket is created until you explicitly confirm below.</p>
+        </div>
+        <label for="assistant-draft-subject">Subject</label>
+        <input id="assistant-draft-subject" name="subject" maxlength="120" required>
+        <label for="assistant-draft-category">Category suggestion</label>
+        <select id="assistant-draft-category" name="issue_category" required>
+          <option value="hardware">Hardware</option>
+          <option value="software">Software</option>
+          <option value="network">Network</option>
+          <option value="access">Access</option>
+          <option value="other">Other</option>
+        </select>
+        <label for="assistant-draft-description">Description</label>
+        <textarea id="assistant-draft-description" name="description" rows="5"
+                  maxlength="4000" required></textarea>
+        <div class="field-grid">
+          <div>
+            <label for="assistant-draft-impact">Impact</label>
+            <select id="assistant-draft-impact" name="impact" required>
+              <option>One user</option>
+              <option>Several users</option>
+              <option>Many users</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div>
+            <label for="assistant-draft-urgency">Work impact</label>
+            <select id="assistant-draft-urgency" name="urgency" required>
+              <option>No work blocked</option>
+              <option>Some work affected</option>
+              <option>Work blocked</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+        </div>
+        <p id="assistant-draft-message" class="notice" role="status" aria-live="polite" hidden></p>
+        <button id="assistant-confirm" class="button button-primary" type="submit">
+          Confirm and submit ticket
+        </button>
+      </form>
+    </section>
+    <section class="panel form-panel" aria-labelledby="form-title">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">NEW REQUEST</p>
+          <h2 id="form-title">Submit a support ticket</h2>
+        </div>
+        <span class="privacy-note">Do not include passwords or confidential information.</span>
+      </div>
+      <form id="ticket-form">
+        <label for="subject">Short summary <span aria-hidden="true">*</span></label>
+        <input id="subject" name="subject" maxlength="120" required
+               placeholder="For example: External display stays blank">
+
+        <label for="issue_category">Issue category <span aria-hidden="true">*</span></label>
+        <select id="issue_category" name="issue_category" required>
+          <option value="">Select a category</option>
+          <option value="hardware">Hardware</option>
+          <option value="software">Software</option>
+          <option value="network">Network</option>
+          <option value="access">Access</option>
+          <option value="other">Other / not sure</option>
+        </select>
+
+        <label for="description">What happened? <span aria-hidden="true">*</span></label>
+        <textarea id="description" name="description" rows="5" maxlength="4000" required
+                  placeholder="Include what you expected, what happened, and any safe step already tried."></textarea>
+
+        <div class="field-grid">
+          <div>
+            <label for="impact">Who is affected? <span aria-hidden="true">*</span></label>
+            <select id="impact" name="impact" required>
+              <option value="">Select impact</option>
+              <option>One user</option>
+              <option>Several users</option>
+              <option>Many users</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div>
+            <label for="urgency">Work impact <span aria-hidden="true">*</span></label>
+            <select id="urgency" name="urgency" required>
+              <option value="">Select work impact</option>
+              <option>No work blocked</option>
+              <option>Some work affected</option>
+              <option>Work blocked</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+        </div>
+        <p class="form-hint">No name, email, or employee identifier is collected in this prototype.</p>
+        <button class="button button-primary" type="submit">Submit ticket</button>
+      </form>
+      <div id="form-message" class="notice" role="status" aria-live="polite" hidden></div>
+    </section>
+  </main>
+  <footer class="site-footer">The conversational assistant uses retrieval-based fallback and has no live LLM connection.</footer>
+</body>
+</html>

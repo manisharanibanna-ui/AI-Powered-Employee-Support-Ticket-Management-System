@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0",
+  "articles": [
+    {
+      "article_id": "KB-HW-001",
+      "title": "Check basic device power and connections",
+      "category": "hardware",
+      "issue_description": "A device does not start or loses power during normal use.",
+      "troubleshooting_steps": [
+        "Check that the approved power cable is seated at both ends.",
+        "If safe and permitted, try the approved power source normally used for the device.",
+        "Note any visible warning or unusual behavior without opening the device."
+      ],
+      "contact_support_when": "Contact support if it still does not start, shows damage, or becomes unusually hot.",
+      "limitations_or_warnings": "Do not open the device, use damaged cables, or attempt electrical repairs."
+    },
+    {
+      "article_id": "KB-HW-002",
+      "title": "Check an external display connection",
+      "category": "hardware",
+      "issue_description": "An external display is blank or is not detected during ordinary use.",
+      "troubleshooting_steps": [
+        "Confirm the display is powered on and its cable is firmly connected.",
+        "If available, select the display input normally used for the connected device.",
+        "Reconnect the cable once if it is safe to do so."
+      ],
+      "contact_support_when": "Contact support if the display remains blank or the cable or connector appears damaged.",
+      "limitations_or_warnings": "Do not force connectors or change restricted device settings."
+    },
+    {
+      "article_id": "KB-HW-003",
+      "title": "Check keyboard and pointing-device connections",
+      "category": "hardware",
+      "issue_description": "A keyboard or mouse has delayed or missing input.",
+      "troubleshooting_steps": [
+        "Check that the device is connected using its normal approved connection.",
+        "If the device is wireless, check its ordinary power indicator or replaceable battery only as directed by its manufacturer.",
+        "Reconnect once and note whether the issue affects one or both input devices."
+      ],
+      "contact_support_when": "Contact support if input remains unreliable or the device shows physical damage.",
+      "limitations_or_warnings": "Do not install unapproved drivers or open the device."
+    },
+    {
+      "article_id": "KB-HW-004",
+      "title": "Check headset and camera basics",
+      "category": "hardware",
+      "issue_description": "A work headset or camera is not detected or produces no expected output.",
+      "troubleshooting_steps": [
+        "Confirm the device is connected and not physically obstructed.",
+        "Check the application's normal audio or camera selection without changing security controls.",
+        "Reconnect the device once and note whether another approved application behaves the same way."
+      ],
+      "contact_support_when": "Contact support if the device remains unavailable or if multiple users have the same issue.",
+      "limitations_or_warnings": "Do not record others without authorization or bypass privacy controls."
+    },
+    {
+      "article_id": "KB-HW-005",
+      "title": "Check a dock, printer, or external peripheral",
+      "category": "hardware",
+      "issue_description": "A connected dock, printer, or approved peripheral is not detected or produces no output.",
+      "troubleshooting_steps": [
+        "Confirm the peripheral is powered and connected using its normal cable or approved connection.",
+        "For a printer, check its visible status display and whether paper is available; do not open service panels.",
+        "Reconnect once if safe and note any visible status message."
+      ],
+      "contact_support_when": "Contact support if the device remains unavailable, displays a fault, or appears damaged.",
+      "limitations_or_warnings": "Do not open equipment, clear internal jams, or install unapproved software."
+    },
+    {
+      "article_id": "KB-SW-001",
+      "title": "Troubleshoot an application that will not open",
+      "category": "software",
+      "issue_description": "An approved work application closes, freezes, or shows a blank view.",
+      "troubleshooting_steps": [
+        "Close and reopen the application once using its normal controls.",
+        "If appropriate, restart the device at a convenient time and retry.",
+        "Note the application name and non-sensitive wording of any error."
+      ],
+      "contact_support_when": "Contact support if the issue continues or prevents an important task.",
+      "limitations_or_warnings": "Do not download replacement software or share confidential files in a support request."
+    },
+    {
+      "article_id": "KB-SW-002",
+      "title": "Check a document save or export issue",
+      "category": "software",
+      "issue_description": "A document or spreadsheet change does not save or export as expected.",
+      "troubleshooting_steps": [
+        "Check for an ordinary save or export confirmation in the application.",
+        "If safe, try a new copy in an approved location without including confidential content in the support request.",
+        "Record the general action that failed and any non-sensitive error text."
+      ],
+      "contact_support_when": "Contact support if work may be lost or the save/export problem continues.",
+      "limitations_or_warnings": "Avoid repeated actions that could overwrite work; follow the application's approved recovery guidance."
+    },
+    {
+      "article_id": "KB-SW-003",
+      "title": "Use approved application updates",
+      "category": "software",
+      "issue_description": "An application behaves unexpectedly or may need an update.",
+      "troubleshooting_steps": [
+        "Check for update guidance in the organization's approved software source.",
+        "Install updates only through the approved method and at a suitable time.",
+        "Retry the affected task after the update completes."
+      ],
+      "contact_support_when": "Contact support if no approved update is available or the problem remains.",
+      "limitations_or_warnings": "Do not bypass administrator controls or install software from unknown sources."
+    },
+    {
+      "article_id": "KB-SW-004",
+      "title": "Check a work-browser display issue",
+      "category": "software",
+      "issue_description": "A work page displays incorrectly or behaves differently in an approved browser.",
+      "troubleshooting_steps": [
+        "Reload the page once and check whether other approved pages behave normally.",
+        "If permitted, try the same task in another approved browser.",
+        "Record the general page behavior without copying confidential page content."
+      ],
+      "contact_support_when": "Contact support if the issue continues across approved browser options.",
+      "limitations_or_warnings": "Do not disable security settings or clear stored data unless approved guidance says to do so."
+    },
+    {
+      "article_id": "KB-SW-005",
+      "title": "Check a meeting application's basic settings",
+      "category": "software",
+      "issue_description": "A meeting application has a display or audio behavior issue.",
+      "troubleshooting_steps": [
+        "Check the application's normal device selection and volume controls.",
+        "Leave and rejoin the meeting once if appropriate and permitted.",
+        "Note whether the behavior affects one meeting or multiple meetings."
+      ],
+      "contact_support_when": "Contact support if the issue persists or affects a time-sensitive meeting.",
+      "limitations_or_warnings": "Do not record or share meeting content without authorization."
+    },
+    {
+      "article_id": "KB-NET-001",
+      "title": "Check an approved Wi-Fi connection",
+      "category": "network",
+      "issue_description": "An approved Wi-Fi connection is unavailable or intermittent.",
+      "troubleshooting_steps": [
+        "Check whether the device's normal wireless control is enabled.",
+        "Reconnect only to the approved network using the normal connection flow.",
+        "Note whether the issue affects one device or multiple people in the area."
+      ],
+      "contact_support_when": "Contact support if the approved network remains unavailable or several users are affected.",
+      "limitations_or_warnings": "Never send passwords or authentication codes in a ticket; do not connect to unknown networks."
+    },
+    {
+      "article_id": "KB-NET-002",
+      "title": "Check a wired network connection",
+      "category": "network",
+      "issue_description": "A wired network connection is not detected or drops unexpectedly.",
+      "troubleshooting_steps": [
+        "Check that the cable is connected at the normal accessible ports.",
+        "If safe, reconnect the cable once and check the device's ordinary connection indicator.",
+        "Note whether nearby users report the same problem."
+      ],
+      "contact_support_when": "Contact support if the connection remains unavailable or the cable/port appears damaged.",
+      "limitations_or_warnings": "Do not change network configuration or access restricted wiring areas."
+    },
+    {
+      "article_id": "KB-NET-003",
+      "title": "Check an approved remote network session",
+      "category": "network",
+      "issue_description": "An approved remote connection cannot be established or is interrupted.",
+      "troubleshooting_steps": [
+        "Confirm that the device has an ordinary internet connection.",
+        "Retry the approved remote connection flow once.",
+        "Record the time and non-sensitive error wording if the attempt fails."
+      ],
+      "contact_support_when": "Contact support if the approved connection continues to fail.",
+      "limitations_or_warnings": "Do not bypass remote-access controls or share authentication information."
+    },
+    {
+      "article_id": "KB-NET-004",
+      "title": "Check meeting connection quality",
+      "category": "network",
+      "issue_description": "A meeting connection is slow or intermittently disrupted.",
+      "troubleshooting_steps": [
+        "Check whether other approved work services are also affected.",
+        "If appropriate, turn off nonessential video using the meeting application's normal controls.",
+        "Note whether the issue affects one participant or multiple participants."
+      ],
+      "contact_support_when": "Contact support if the disruption continues or affects a time-sensitive meeting.",
+      "limitations_or_warnings": "Do not change network security settings or collect other participants' private information."
+    },
+    {
+      "article_id": "KB-NET-005",
+      "title": "Report a slow or interrupted work connection",
+      "category": "network",
+      "issue_description": "A work network connection or approved service responds slowly or intermittently.",
+      "troubleshooting_steps": [
+        "Note the approximate time and the general service affected.",
+        "Check whether the issue persists after one normal reconnect.",
+        "State whether a workaround is available and how many users appear affected."
+      ],
+      "contact_support_when": "Contact support if work is blocked, several users are affected, or the issue recurs.",
+      "limitations_or_warnings": "Do not include private network addresses, passwords, or confidential service data."
+    },
+    {
+      "article_id": "KB-ACC-001",
+      "title": "Troubleshoot a work-service sign-in loop",
+      "category": "access",
+      "issue_description": "A work service repeatedly returns to its sign-in page.",
+      "troubleshooting_steps": [
+        "Use the normal organization-provided sign-in entry point.",
+        "Close and reopen the service once using the approved browser or application.",
+        "Record the non-sensitive message and the general service name."
+      ],
+      "contact_support_when": "Contact support if the loop continues or the service is needed for a time-sensitive task.",
+      "limitations_or_warnings": "Never provide passwords or authentication codes to support or in a ticket; do not bypass sign-in controls."
+    },
+    {
+      "article_id": "KB-ACC-002",
+      "title": "Request access through the approved process",
+      "category": "access",
+      "issue_description": "A user needs access to an application or work resource.",
+      "troubleshooting_steps": [
+        "Identify the resource by its approved, non-confidential name.",
+        "Use the organization's approved access-request process, if one is available.",
+        "Provide only the business context requested by that process."
+      ],
+      "contact_support_when": "Contact support if the request path is unclear or an existing request needs review.",
+      "limitations_or_warnings": "This article does not grant authorization. Do not ask another person to share their account."
+    },
+    {
+      "article_id": "KB-ACC-003",
+      "title": "Handle an expected authentication prompt safely",
+      "category": "access",
+      "issue_description": "An expected authentication prompt is not appearing or is delayed.",
+      "troubleshooting_steps": [
+        "Check that the normal sign-in flow has reached the expected step.",
+        "Retry once using the approved method if the prompt is expected.",
+        "Report the general behavior without including any code or approval secret."
+      ],
+      "contact_support_when": "Contact support if the expected prompt remains unavailable or an unexpected prompt appears.",
+      "limitations_or_warnings": "Never approve an unexpected request or disclose authentication codes."
+    },
+    {
+      "article_id": "KB-ACC-004",
+      "title": "Respond to an account availability notice",
+      "category": "access",
+      "issue_description": "A work account displays an availability, lock, or restriction notice.",
+      "troubleshooting_steps": [
+        "Read the notice and follow only its approved self-service guidance, if provided.",
+        "Wait before repeated attempts if the notice advises doing so.",
+        "Record the general notice wording without including credentials."
+      ],
+      "contact_support_when": "Contact support if approved self-service guidance is unavailable or unsuccessful.",
+      "limitations_or_warnings": "Do not attempt to bypass account protections or use another person's account."
+    },
+    {
+      "article_id": "KB-ACC-005",
+      "title": "Check expected access to a shared work resource",
+      "category": "access",
+      "issue_description": "An expected shared resource or workspace is not visible or accessible.",
+      "troubleshooting_steps": [
+        "Confirm the resource name through an approved source.",
+        "Check whether access to the resource is expected for the current task.",
+        "Use the approved access-request process if access is needed but not present."
+      ],
+      "contact_support_when": "Contact support if access appears inconsistent with an approved request or the resource is unavailable.",
+      "limitations_or_warnings": "Do not change permissions or attempt to access resources without authorization."
+    },
+    {
+      "article_id": "KB-OTH-001",
+      "title": "Prepare details for an unclear IT issue",
+      "category": "other",
+      "issue_description": "The affected IT service or cause of an issue is not yet clear.",
+      "troubleshooting_steps": [
+        "Describe what you expected and what happened instead.",
+        "Include when the behavior began and whether work is blocked.",
+        "Note whether a safe, approved workaround is available."
+      ],
+      "contact_support_when": "Contact support if the issue blocks work, affects multiple people, or remains unclear.",
+      "limitations_or_warnings": "Do not include passwords, authentication codes, private addresses, or confidential content."
+    },
+    {
+      "article_id": "KB-OTH-002",
+      "title": "Find the approved employee support path",
+      "category": "other",
+      "issue_description": "An employee is unsure where to ask a general IT support question.",
+      "troubleshooting_steps": [
+        "Use the employee support entry point provided by the organization.",
+        "Choose the closest available IT topic or describe the issue in plain language.",
+        "Ask for clarification if the correct queue is not apparent."
+      ],
+      "contact_support_when": "Contact the service desk through an approved channel if the support path cannot be found.",
+      "limitations_or_warnings": "Specific portal locations and team names depend on the organization's configuration."
+    },
+    {
+      "article_id": "KB-OTH-003",
+      "title": "Prepare a general IT how-to question",
+      "category": "other",
+      "issue_description": "An employee has a non-urgent IT question that does not fit a known issue category.",
+      "troubleshooting_steps": [
+        "Describe the task you want to complete and the general tool involved.",
+        "Mention what you already tried using approved guidance.",
+        "Ask for a safe next step if the guidance is unclear."
+      ],
+      "contact_support_when": "Contact support if the question becomes a work-blocking issue or needs authorized action.",
+      "limitations_or_warnings": "Do not follow unverified instructions that bypass security or access controls."
+    },
+    {
+      "article_id": "KB-OTH-004",
+      "title": "Report an unexpected work-tool behavior",
+      "category": "other",
+      "issue_description": "A work tool behaves unexpectedly but the symptom does not yet identify a support category.",
+      "troubleshooting_steps": [
+        "Describe the visible behavior in ordinary terms.",
+        "Include the sequence of normal steps immediately before it occurred.",
+        "State whether the behavior is repeatable without sharing confidential content."
+      ],
+      "contact_support_when": "Contact support if the behavior recurs, risks work loss, or affects other users.",
+      "limitations_or_warnings": "Avoid including private employee or company information in screenshots or descriptions."
+    },
+    {
+      "article_id": "KB-OTH-005",
+      "title": "Ask for initial support triage",
+      "category": "other",
+      "issue_description": "An IT request needs review to determine the appropriate support area.",
+      "troubleshooting_steps": [
+        "Summarize the request in one or two sentences.",
+        "State the impact, urgency, and any safe workaround that is known.",
+        "Leave unknown details marked as unknown rather than guessing."
+      ],
+      "contact_support_when": "Contact support for triage when the category or next step remains uncertain.",
+      "limitations_or_warnings": "This article does not establish priority policy or promise a response time."
+    }
+  ]
+}
