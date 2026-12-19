@@ -173,8 +173,14 @@ claims, explicit agent LLM refresh, and preservation of ticket workflow fields.
 Existing tests continue to cover ticket creation, status changes, assistant
 confirmation, and scenario-group classifier evaluation.
 
-Verification completed: **48 Python tests passed**, **3 JavaScript interaction
-tests passed**, and all three `node --check` commands passed.
+Historical Activity 06 verification: **48 Python tests passed**, **3
+JavaScript interaction tests passed**, and all three `node --check` commands
+passed at that stage.
+
+Latest recorded final regression verification: **60 Python tests passed** and
+**4 JavaScript tests passed**. These later totals supersede the Activity 06
+counts as current-suite totals; the 48/3 counts above are retained as
+historical results for the earlier verification.
 
 The mocked tests demonstrate application behavior only. The live check above
 confirms one successful connection to the configured model; it does not prove

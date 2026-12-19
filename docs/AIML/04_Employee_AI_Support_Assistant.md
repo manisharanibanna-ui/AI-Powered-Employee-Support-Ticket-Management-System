@@ -1,11 +1,18 @@
 # Activity 04: Employee AI Support Assistant
 
+> **Historical implementation stage:** This document describes the original
+> retrieval-based assistant before the optional LLM integration in Activity
+> 06. It is not a description of the current overall LLM-enabled system.
+> Current provider configuration, feature behavior, and fallback are documented
+> in [Activity 06](./06_LLM_Integration.md) and
+> [Activity 07](./07_LLM_Feature_Integration_Testing.md).
+
 ## Overview
 
-Activity 04 adds an employee-facing support conversation to the Flask ticket
-application. Despite the activity name, this prototype does not use a
-generative AI model or a live LLM provider. It uses a deterministic,
-retrieval-based fallback and clearly discloses this to employees.
+At this implementation stage, Activity 04 added an employee-facing support
+conversation to the Flask ticket application. The assistant used a
+deterministic, retrieval-based implementation and did not use a generative
+model or live LLM provider.
 
 The assistant reuses the existing ticket-category classifier and local
 knowledge-base retriever. It can ask for more detail when the classifier

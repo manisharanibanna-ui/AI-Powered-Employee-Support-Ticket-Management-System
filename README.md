@@ -64,8 +64,12 @@ Configured provider calls send the relevant employee message or ticket text
 and, for response drafts, the selected knowledge-base content to that
 provider. Use synthetic data only and review the provider's data-handling
 terms. API keys are read from environment configuration and are never
-displayed in the application or included in prompts. No real provider call
-has been verified for this project; LLM behavior is tested with mocks.
+displayed in the application or included in prompts. A minimal live Gemini
+chat-completion connection was verified on 2026-12-18; this does not verify
+application output quality or consistent availability. Controlled feature
+checks accepted live assistant and summary outputs, but the live response-draft
+check timed out and used fallback. Automated feature behavior is also tested
+with mocks.
 
 ## Run automated tests
 

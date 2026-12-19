@@ -94,7 +94,7 @@ copying it and that copying does not send it.
 
 ## Test results
 
-Verification completed:
+Historical Activity 07 verification at the time of this document:
 
 - Python: **54 tests passed**.
 - Focused Python: **7 agent-assistance tests** and **4 LLM feature tests**
@@ -102,6 +102,11 @@ Verification completed:
 - The existing JavaScript dashboard suite previously passed **3 tests** with
   syntax checks for all 3 JavaScript files. JavaScript was unchanged and was
   not rerun in this follow-up.
+
+Latest recorded final regression verification: **60 Python tests passed**
+and **4 JavaScript tests passed**. These later totals supersede the historical
+suite totals above as current regression results. They do not change the live
+Gemini feature results below.
 
 The feature-level mock tests confirm the expected workflows and fallback
 behavior, but they do not prove live Gemini feature output quality. The

@@ -242,7 +242,17 @@ No example contains a real employee or an actual system identifier.
 
 ## 8. AI Evaluation Plan
 
-Evaluation is proposed; no test results, accuracy, latency, cost, or business improvement have been measured. Create a versioned, human-reviewed synthetic test set before comparing approaches. Keep training, tuning, and test scenario families separate.
+The statement that no test results or latency had been measured describes the
+original design stage. Later implementation and integration testing recorded
+limited results: a Gemini connection check took 3,236 ms; one successful live
+ticket-summary check took 5,218 ms; an employee assistant check returned a
+successful live response, but its latency was not recorded; and an agent
+response-draft live check timed out after 30,539 ms, with fallback available.
+These are isolated checks, not a formal performance benchmark. Token usage has
+not been aggregated, and actual API costs have not been measured. The proposed
+evaluation approach below remains future work: create a versioned,
+human-reviewed synthetic test set before comparing approaches. Keep training,
+tuning, and test scenario families separate.
 
 | Dimension | Proposed evaluation |
 |---|---|
